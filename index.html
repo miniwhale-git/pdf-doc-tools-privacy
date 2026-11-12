@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF &amp; Doc Tools Privacy Policy</title>
+<title>Toolkit Privacy Policy</title>
 <style>
   :root { --bg: #ffffff; --text: #1b1b21; --muted: #5b5e71; --accent: #3a56c5; }
   @media (prefers-color-scheme: dark) { :root { --bg: #121318; --text: #e4e1e9; --muted: #a9abbd; --accent: #b8c4ff; } }
@@ -17,48 +17,70 @@
 </head>
 <body>
 <main>
-  <h1>PDF &amp; Doc Tools Privacy Policy</h1>
-  <p class="muted">Last updated: 23 October 2026</p>
+  <h1>Toolkit Privacy Policy</h1>
+  <p class="muted">Last updated: 12 November 2026</p>
 
-  <p>PDF &amp; Doc Tools is a document reader and PDF editor for Android. This policy explains what happens to
-  your information when you use it. In short: <strong>PDF &amp; Doc Tools does not collect, store on servers, or
-  share any personal data.</strong></p>
+  <p>Toolkit (earlier called PDF &amp; Doc Tools) is a file manager, gallery, media player, document reader,
+  PDF editor and phone safety checker for Android, made by attnom. In short: <strong>Toolkit has no ads, no
+  analytics and no account, and it does not send your files, your list of apps or anything else about you to
+  anyone.</strong> Its one use of the internet is downloading threat lists, described below.</p>
 
-  <h2>No internet access</h2>
-  <p>PDF &amp; Doc Tools does not request the Android internet permission. It cannot send your documents or any
-  other information off your device.</p>
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li><strong>Your files.</strong> Documents, photos, videos and music you open, edit, scan or create are read
+    and written only on your phone. Files you create are saved in the Toolkit folders under Documents and
+    Pictures. Toolkit never uploads them.</li>
+    <li><strong>Your list of apps.</strong> The App check reads the name, signing certificate and permissions of
+    each installed app and compares them with the threat lists on the phone. The result is shown on the phone
+    and kept in the app's private storage. It is never sent anywhere.</li>
+    <li><strong>Links you check.</strong> When you scan a code, share a message to Toolkit, or open a web link
+    through Toolkit, the address is checked on the phone against the threat lists and for address tricks.
+    Toolkit then passes the link to your browser, or stops and warns you. A short history of recent code scans
+    and link checks may be kept on the phone.</li>
+    <li><strong>Your settings.</strong> Recently opened and starred documents, reading positions, bookmarks, saved
+    signatures and settings stay on the phone. They may be included in your device's own backup if you turn on
+    Android backup. You can clear them in Toolkit's Settings or by uninstalling the app.</li>
+  </ul>
 
-  <h2>Your documents</h2>
-  <p>Documents you open, edit or create are read and written only on your device. Files you create
-  (for example merged, signed or converted PDFs) are saved to your device's Documents/PDF &amp; Doc Tools or
-  Pictures/PDF &amp; Doc Tools folders. PDF &amp; Doc Tools never uploads them.</p>
+  <h2>The one use of the internet: threat lists</h2>
+  <p>About once a day, after you have agreed, Toolkit downloads updated threat lists. They are static files on
+  GitHub Pages, at miniwhale-git.github.io/toolkit-definitions. The request is a plain download. Toolkit sends no
+  identifier, no account, no list of apps, no file name and no link with it. As with any web server, GitHub, which
+  hosts the files, sees the IP address a request comes from and handles it under GitHub's own privacy statement.
+  Toolkit checks each list against a signature built into the app before it uses it.</p>
+  <p>You can switch list updates off in the app. Toolkit then keeps using the lists that came with the installed
+  version. Everything else in Toolkit works without an internet connection.</p>
 
-  <h2>Storage permission</h2>
-  <p>If you allow it, PDF &amp; Doc Tools uses the "All files access" permission only to find and list the
-  documents on your device so you can open them in one place. You can refuse or withdraw this
-  permission at any time in Android Settings; PDF &amp; Doc Tools then works through the system file picker.</p>
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>See all apps.</strong> Used only for the App check, to find known stalkerware and malware and risky
+    behaviour among the apps you have installed. The list does not leave the phone.</li>
+    <li><strong>Remove apps.</strong> Lets Toolkit open Android's own uninstall screen. Nothing is removed until you
+    confirm there.</li>
+    <li><strong>Internet.</strong> Used only for the threat-list download above.</li>
+    <li><strong>All files access.</strong> If you allow it, Toolkit uses it to list and manage the files on your
+    phone in one place. You can refuse or withdraw it at any time in Android Settings. Toolkit then works through
+    the system file picker.</li>
+    <li><strong>Notifications.</strong> Used for the playback and file-copy notifications.</li>
+  </ul>
 
-  <h2>Information kept on your device</h2>
-  <p>PDF &amp; Doc Tools keeps a list of recently opened and starred documents, your reading position, bookmarks,
-  saved signatures and your settings. This information stays on your device, may be included in your
-  device's own backup if you enable Android backup, and can be cleared in the app's Settings or by
-  uninstalling the app.</p>
-
-  <h2>Document scanning</h2>
-  <p>The "Scan to PDF" feature uses the Google Play services document scanner, which runs on your
-  device. PDF &amp; Doc Tools receives only the scanned pages you choose to save.</p>
+  <h2>Google Play services components</h2>
+  <p>The document scanner and the code scanner are Google Play services components. They run on your phone
+  through Google Play services, and Toolkit receives only the pages or the code you choose to keep. Anything those
+  components report to Google is covered by Google's own privacy policy. Toolkit does not send your scans anywhere.</p>
 
   <h2>Ads, analytics and tracking</h2>
-  <p>PDF &amp; Doc Tools contains no advertising, analytics, crash-reporting or tracking libraries.</p>
+  <p>Toolkit contains no advertising, analytics, crash-reporting or tracking libraries, and does not use the
+  advertising ID.</p>
 
   <h2>Children</h2>
-  <p>PDF &amp; Doc Tools does not knowingly collect information from anyone, including children.</p>
+  <p>Toolkit does not knowingly collect information from anyone, including children.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the updated version will be published at this address with a new date.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:admin@attnom.com">admin@attnom.com</a></p>
+  <p>Questions about this policy: <a href="mailto:support@attnom.com">support@attnom.com</a></p>
 </main>
 </body>
 </html>
