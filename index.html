@@ -18,7 +18,7 @@
 <body>
 <main>
   <h1>Toolkit Privacy Policy</h1>
-  <p class="muted">Last updated: 12 November 2026</p>
+  <p class="muted">Last updated: 22 November 2026</p>
 
   <p>Toolkit (earlier called PDF &amp; Doc Tools) is a file manager, gallery, media player, document reader,
   PDF editor and phone safety checker for Android, made by attnom. In short: <strong>Toolkit has no ads, no
@@ -33,10 +33,19 @@
     <li><strong>Your list of apps.</strong> The App check reads the name, signing certificate and permissions of
     each installed app and compares them with the threat lists on the phone. The result is shown on the phone
     and kept in the app's private storage. It is never sent anywhere.</li>
+    <li><strong>App files you open.</strong> An Android app file you open in Toolkit is checked on the phone, against
+    the threat lists, its signing key and its permissions, and is never sent anywhere.</li>
     <li><strong>Links you check.</strong> When you scan a code, share a message to Toolkit, or open a web link
     through Toolkit, the address is checked on the phone against the threat lists and for address tricks.
     Toolkit then passes the link to your browser, or stops and warns you. A short history of recent code scans
     and link checks may be kept on the phone.</li>
+    <li><strong>Your calls.</strong> If you turn on call screening, Android asks Toolkit about each incoming call
+    from a number you have not saved, and Toolkit decides on the phone whether it rings, is silenced or is blocked.
+    Calls from your saved contacts never reach Toolkit. The numbers, your allow and block lists, your Spam and Fine
+    marks and a history of the last 100 screened calls are kept in the app's private storage, are not included in
+    Android backup, and are never sent anywhere. Clear History and Forget what Toolkit learned remove them.</li>
+    <li><strong>Messages you check.</strong> A message you paste or share into Check a message is checked on the
+    phone and is not kept or sent anywhere.</li>
     <li><strong>Your settings.</strong> Recently opened and starred documents, reading positions, bookmarks, saved
     signatures and settings stay on the phone. They may be included in your device's own backup if you turn on
     Android backup. You can clear them in Toolkit's Settings or by uninstalling the app.</li>
@@ -57,17 +66,31 @@
     behaviour among the apps you have installed. The list does not leave the phone.</li>
     <li><strong>Remove apps.</strong> Lets Toolkit open Android's own uninstall screen. Nothing is removed until you
     confirm there.</li>
+    <li><strong>Install apps.</strong> Lets Toolkit hand an app file you opened to Android's own installer. Nothing
+    is installed until you confirm there, and Toolkit never downloads or installs apps by itself.</li>
     <li><strong>Internet.</strong> Used only for the threat-list download above.</li>
     <li><strong>All files access.</strong> If you allow it, Toolkit uses it to list and manage the files on your
     phone in one place. You can refuse or withdraw it at any time in Android Settings. Toolkit then works through
     the system file picker.</li>
-    <li><strong>Notifications.</strong> Used for the playback and file-copy notifications.</li>
+    <li><strong>Call screening.</strong> Android's caller ID and spam role, which you turn on in Toolkit. It lets
+    Toolkit silence or block calls from numbers you have not saved. Only one app can hold it, and you can turn it
+    off in Android Settings at any time.</li>
+    <li><strong>Notification access (optional).</strong> If you allow it, Toolkit notes only that a delivery,
+    shopping or cab app shows an order, so that calls ring while you expect one. It does not read, keep or send
+    the text of any notification, and it never looks at your messages app.</li>
+    <li><strong>Notifications.</strong> Used for the playback and file-copy notifications, and for a quiet note
+    after a call was silenced or blocked.</li>
   </ul>
 
   <h2>Google Play services components</h2>
   <p>The document scanner and the code scanner are Google Play services components. They run on your phone
   through Google Play services, and Toolkit receives only the pages or the code you choose to keep. Anything those
   components report to Google is covered by Google's own privacy policy. Toolkit does not send your scans anywhere.</p>
+
+  <h2>Update notices</h2>
+  <p>When Toolkit was installed from the Google Play Store, it asks the Play Store app on your phone whether a newer
+  version exists, at most once a day on its own, when you tap Check for updates, or while an update is downloading. Toolkit sends nothing about you with that question. The Play Store app handles
+  it under Google's own privacy policy. A copy installed from anywhere else does not ask.</p>
 
   <h2>Ads, analytics and tracking</h2>
   <p>Toolkit contains no advertising, analytics, crash-reporting or tracking libraries, and does not use the
