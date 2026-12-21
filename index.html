@@ -18,7 +18,7 @@
 <body>
 <main>
   <h1>Toolkit Privacy Policy</h1>
-  <p class="muted">Last updated: 18 December 2026</p>
+  <p class="muted">Last updated: 21 December 2026</p>
 
   <p>Toolkit (earlier called PDF &amp; Doc Tools) is a file manager, gallery, media player, document reader,
   PDF editor and phone safety checker for Android, made by attnom. In short: <strong>Toolkit has no ads, no
@@ -35,10 +35,10 @@
     and kept in the app's private storage. It is never sent anywhere.</li>
     <li><strong>App files you open.</strong> An Android app file you open in Toolkit is checked on the phone, against
     the threat lists, its signing key and its permissions, and is never sent anywhere.</li>
-    <li><strong>Links you check.</strong> When you scan a code, share a message to Toolkit, or open a web link
-    through Toolkit, the address is checked on the phone against the threat lists and for address tricks.
-    Toolkit then passes the link to your browser, or stops and warns you. A short history of recent code scans
-    and link checks may be kept on the phone.</li>
+    <li><strong>Links you check.</strong> When you open a web link through Toolkit or scan a QR code,
+    automatic Link Guard checks the address on the phone against the threat lists and for lookalike tricks,
+    and strips tracking parameters locally. Toolkit then passes the link to your browser, or stops and warns
+    you. A short history of recent code scans and link checks may be kept on the phone.</li>
     <li><strong>Your calls.</strong> If you turn on call screening, Android asks Toolkit about each incoming call
     from a number you have not saved, and Toolkit decides on the phone whether it rings, is silenced or is blocked.
     Calls from your saved contacts never reach Toolkit. The numbers, your allow and block lists, your Spam and Fine
@@ -46,8 +46,7 @@
     Android backup, and are never sent anywhere. Clear History and Forget what Toolkit learned remove them.</li>
     <li><strong>Your texts (only if you allow it).</strong> With Messages turned on and Android's permission given, Toolkit reads the text messages on your phone to sort them, to warn you when a new one looks like a scam, and to find card and bill due dates. It keeps no copy of any text. For a due date it keeps the biller's name, the amount, the date, the message's id and any payment seen, in the app's private storage, until you mark it paid or clear it. Nothing is sent anywhere.</li>
     <li><strong>Your call log (only if you allow it).</strong> With Learn from my calls turned on and Android's permission given, Toolkit reads the numbers, times and lengths of past calls on your phone, at the moment a call comes in and when you open the Calls screen, to know who you have talked to. It keeps no copy of the call log, and nothing is sent anywhere.</li>
-    <li><strong>Messages you check.</strong> A message you paste or share into Check a message is checked on the
-    phone and is not kept or sent anywhere.</li>
+    <li><strong>Locked folder (optional).</strong> Files you add to the Locked folder are encrypted on your phone with AES-256-GCM and stored in the app's private storage, excluded from backup. A 12-word recovery phrase lets you recover your files if your screen lock changes. Nothing is uploaded.</li>
     <li><strong>Your settings.</strong> Recently opened and starred documents, reading positions, bookmarks, saved
     signatures and settings stay on the phone. They may be included in your device's own backup if you turn on
     Android backup. You can clear them in Toolkit's Settings or by uninstalling the app.</li>
@@ -83,14 +82,13 @@
     <li><strong>Text messages (optional).</strong> Read and receive text messages, used only for Messages as described above. Toolkit is not your messaging app and cannot send, delete or block texts.</li>
     <li><strong>Call log (optional).</strong> Read the call log, used only for Learn from my calls as described above.</li>
     <li><strong>Start at boot.</strong> Lets due-date reminders be set again after the phone restarts.</li>
+    <li><strong>Biometric unlock (optional).</strong> Used only to unlock your local Locked folder with fingerprint, face or screen lock. Biometric data is handled by Android and never seen by Toolkit.</li>
     <li><strong>Notifications.</strong> Used for the playback and file-copy notifications, and for a quiet note
     after a call was silenced or blocked.</li>
   </ul>
 
   <h2>Google Play services components</h2>
-  <p>The document scanner and the code scanner are Google Play services components. They run on your phone
-  through Google Play services, and Toolkit receives only the pages or the code you choose to keep. Anything those
-  components report to Google is covered by Google's own privacy policy. Toolkit does not send your scans anywhere.</p>
+  <p>The document scanner, code scanner and on-device text recognition (OCR) are Google Play services components. They run on your phone through Google Play services, and Toolkit receives only the pages, code or text you choose to keep. Anything those components report to Google is covered by Google's own privacy policy. Toolkit does not send your scans or text anywhere.</p>
 
   <h2>Update notices</h2>
   <p>When Toolkit was installed from the Google Play Store, it asks the Play Store app on your phone whether a newer
